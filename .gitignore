@@ -1,0 +1,15 @@
+# LibreOffice & Microsoft Office lock/temp files
+.~lock.*
+~$*.xlsx
+~$*.docx
+~$*.pptx
+
+# OS & Editor clutter
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+
+# Python temporary artifacts
+__pycache__/
+*.pyc
