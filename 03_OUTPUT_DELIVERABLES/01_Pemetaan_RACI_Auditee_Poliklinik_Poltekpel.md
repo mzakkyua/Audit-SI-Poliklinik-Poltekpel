@@ -2,7 +2,7 @@
 **Objek Audit:** Layanan & Proses Operasional Poliklinik Politeknik Pelayaran (Poltekpel) Surabaya  
 **Mata Kuliah:** Audit Sistem Informasi (`SI231135`) — Dosen Pengampu: Siti Mukaromah, S.Kom., M.Kom.  
 **Kelompok:** Audit jaya (Balqis Trihapsari Adiratna, Jonatan Risa Siswanto, Ahmad Fadhoil, Muhammad Zakky Ulil Amry)  
-**Baseline Scope Terverifikasi Excel (`Canvas` & Bimbingan Bu Siti):** `DSS05` (`100`, Target L4), `MEA03` (`100`, Target L4), `DSS04` (`70`, Target L3), `DSS02` (`55`, Target L3)
+**Baseline Scope Terverifikasi Excel (`Canvas`, Bimbingan Bu Siti & Konsensus Tim):** `DSS05` (`100`, Target L4), `MEA03` (`100`, Target L4), `DSS04` (`70`, Target L3) — *3 Objective Final (19 Management Practices)*
 
 ---
 
@@ -83,21 +83,6 @@ Fokus audit: kesiapan & kelangsungan layanan operasional Poliklinik saat **Trust
 
 ---
 
-### 3.4 `DSS02` — Managed Service Requests and Incidents *(Refined Score: `55` [Initial: `85`] | Target *To-Be*: Level 3)*
-Fokus audit: alur pelaporan, pencatatan, klasifikasi prioritas, eskalasi, penyelesaian, dan pelaporan status gangguan/permintaan layanan harian lintas 5 aplikasi antara Staf Poliklinik dan **Tim IT Poltekpel** (serta eskalasi eksternal ke Pusdatin/BTN).
-
-| Kode & Management Practice COBIT 2019 | Peran Generik RACI ISACA (Acuan Utama)* | Kepala Unit Poliklinik | Staf Operasional Klinik (Admisi/RM/Farmasi) | Tim IT Poltekpel | Auditee Sah (A & R) & Fokus Verifikasi Lapangan |
-| :--- | :--- | :---: | :---: | :---: | :--- |
-| **DSS02.01** *Define incident and service request classification schemes* | A: Service Manager; R: Service Desk / Head IT Operations | C | I | **A / R** | **Tim IT Poltekpel (`A/R`)** — cek apakah ada skema kategori & tingkat prioritas insiden (misal: gangguan pendaftaran/pembayaran = *High*, bug minor = *Low*) serta klasifikasi permintaan layanan (*service request*). |
-| **DSS02.02** *Record, classify and prioritize requests and incidents* | A: Service Manager; R: Service Desk, Users (pelapor) | I | **R** *(pelapor)* | **A / R** *(pencatat & pengklasifikasi)* | **Tim IT Poltekpel (`A/R`) & Staf Operasional (`R`)** — cek media pelaporan gangguan (apakah pakai sistem tiket/log tertulis atau sekadar chat WhatsApp/telepon informal?) dan konsistensi pencatatannya. |
-| **DSS02.03** *Verify, approve and fulfill service requests* | A: Service Manager; R: Service Desk, Business Process Owner (approver) | **C / Approver** | I | **A / R** | **Tim IT Poltekpel (`A/R`) & Kepala Unit (`C`/persetujuan)** — cek alur permintaan layanan standar (pembuatan akun staf baru, penarikan laporan khusus, penyesuaian fitur SIM Poliklinik) & mekanisme otorisasinya. |
-| **DSS02.04** *Investigate, diagnose and allocate incidents* | A: Service Manager; R: Service Desk / IT Operations | I | C | **A / R** | **Tim IT Poltekpel (`A/R`)** — cek cara investigasi & penentuan eskalasi (kapan ditangani internal Tim IT Poltekpel vs kapan dieskalasi ke Pusdatin Kemenhub untuk Transmedic atau Bank BTN untuk Payment). |
-| **DSS02.05** *Resolve and recover from incidents* | A: Service Manager; R: IT Operations / Service Desk | I | C | **A / R** | **Tim IT Poltekpel (`A/R`)** — cek prosedur pemulihan layanan saat aplikasi/WiFi error, dokumentasi *workaround*, dan apakah ada target waktu penyelesaian (*SLA* internal). |
-| **DSS02.06** *Close service requests and incidents* | A: Service Manager; R: Service Desk, Users (konfirmasi) | I | **R** *(konfirmasi selesai)* | **A / R** | **Tim IT Poltekpel (`A/R`) & Staf Operasional (`R`)** — cek apakah penutupan insiden disertai konfirmasi bahwa layanan klinik benar-benar sudah normal dan tercatat status penutupannya. |
-| **DSS02.07** *Track status and produce reports* | A: Service Manager; R: Service Desk / IT Operations | **I / Penerima Laporan** | I | **A / R** | **Tim IT Poltekpel (`A/R`) & konfirmasi Kepala Unit (`I`)** — cek apakah ada rekap/laporan tren insiden berkala (frekuensi error WiFi, BTN, Trustmedis) yang dilaporkan ke Kepala Unit untuk pencegahan gangguan berulang. |
-
----
-
 ## 4. Checklist Khusus Pengecekan *Segregation of Duties (SoD)*
 Sesuai *Panduan COBIT 2019* Bu Siti (Langkah 4) dan standar CISA, auditor wajib memeriksa potensi konflik perangkapan tugas/kewenangan berikut saat kunjungan lapangan:
 1. **Kepala Unit merangkap Dokter Umum (`1 orang`):** Cek apakah otorisasi hak akses rekam medis dan evaluasi kepatuhan SOP tetap memiliki mekanisme pemeriksaan silang (*checks & balances*) atau terdokumentasi terpisah dari aktivitas pelayanan medis harian.
@@ -106,13 +91,13 @@ Sesuai *Panduan COBIT 2019* Bu Siti (Langkah 4) dan standar CISA, auditor wajib 
 
 ---
 
-## 5. Rencana Pembagian Sesi Wawancara Auditee (Efisien & Sesuai RACI)
-Agar kunjungan lapangan efisien dan tepat sasaran tanpa membebani layanan pasien:
+## 5. Rencana Pembagian Sesi Wawancara Auditee (Efisien — Luring / Daring / WA Terstruktur)
+Agar pengumpulan bukti efisien, fleksibel, dan tepat sasaran tanpa membebani layanan pasien:
 - **Sesi 1 — Kepala Unit Poliklinik** *(~30–40 menit):* Fokus `MEA03` (`A` seluruh practice), `DSS04` (`A` kebijakan BCP, fallback, pasca-pemulihan), `DSS05.04–05.06` (otorisasi akses & SOP rekam medis), `PA 2.1–4.2` tata kelola unit, + **2 Celah Data Wawancara Awal**.
-- **Sesi 2 — Perwakilan Staf Operasional Klinik (Admisi/Rekam Medis & Farmasi)** *(~30–40 menit):* Fokus bukti pelaksanaan harian `DSS05.03–05.06`, `MEA03.03`, `DSS04.02–04.04/04.06/04.08` (alur manual tanpa No. RM, kwitansi stempel basah BTN, antrean manual), `DSS02.02/02.06` (pelaporan gangguan), + **Celah Data #2** (frekuensi & dampak nyata insiden harian) + observasi langsung loket & ruang RM.
-- **Sesi 3 — Perwakilan Tim IT Poltekpel Surabaya** *(~30–45 menit):* Fokus `DSS05.01–05.04/05.07` (antivirus, WiFi, *endpoint*, administrasi akun, monitoring kerentanan), `DSS04.02/04.07/04.08` (ketahanan WiFi/aplikasi & *backup/restore*), `DSS02.01–02.07` (alur tiket/pencatatan, prioritas, SLA, eskalasi ke Pusdatin/BTN, laporan insiden), serta `MEA03.01–03.03` (dukungan teknis RME/SIM Poliklinik).
+- **Sesi 2 — Perwakilan Staf Operasional Klinik (Admisi/Rekam Medis & Farmasi)** *(~30–40 menit):* Fokus bukti pelaksanaan harian `DSS05.03–05.06`, `MEA03.03`, `DSS04.02–04.04/04.06/04.08` (alur manual tanpa No. RM, kwitansi stempel basah BTN, antrean manual), + **Celah Data #2** (frekuensi & dampak nyata insiden harian) + observasi langsung loket & ruang RM.
+- **Sesi 3 — Perwakilan Tim IT Poltekpel Surabaya** *(~30–40 menit):* Fokus `DSS05.01–05.04/05.07` (antivirus, WiFi, *endpoint*, administrasi akun, monitoring kerentanan), `DSS04.02/04.07/04.08` (ketahanan WiFi/aplikasi, pemulihan gangguan, & *backup/restore*), serta `MEA03.01–03.03` (dukungan teknis RME/SIM Poliklinik).
 
 ---
 
 > **Catatan Transparansi Akademik (COBIT 2019):**  
-> Seluruh kode dan nama *Management Practice* di atas (`DSS05.01–05.07`, `MEA03.01–03.04`, `DSS04.01–04.08`, `DSS02.01–02.07`) mengikuti struktur resmi **COBIT 2019**. Mengacu pada catatan resmi Bu Siti (*Perhitungan Capability Level*, hal. 5), matriks RACI lengkap 26 peran organisasi dan redaksi rinci *activities* serta *Input/Output* resmi berada pada publikasi berbayar **ISACA — *COBIT 2019 Framework: Governance and Management Objectives***. Kolom *"Peran Generik RACI ISACA"* pada dokumen ini merupakan ringkasan peran inti (`A/R`) untuk pemetaan ke konteks unit klinik skala kecil; apabila saat bimbingan diperlukan kutipan teks persis seluruh 26 kolom RACI ISACA, kelompok dapat melakukan verifikasi silang langsung melalui akses resmi ISACA / `cobitonline.isaca.org`.
+> Seluruh 19 kode dan nama *Management Practice* di atas (`DSS05.01–05.07`, `MEA03.01–03.04`, `DSS04.01–04.08`) mengikuti struktur resmi **COBIT 2019**. Mengacu pada catatan resmi Bu Siti (*Perhitungan Capability Level*, hal. 5), matriks RACI lengkap 26 peran organisasi dan redaksi rinci *activities* serta *Input/Output* resmi berada pada publikasi berbayar **ISACA — *COBIT 2019 Framework: Governance and Management Objectives***. Kolom *"Peran Generik RACI ISACA"* pada dokumen ini merupakan ringkasan peran inti (`A/R`) untuk pemetaan ke konteks unit klinik skala kecil; apabila saat bimbingan diperlukan kutipan teks persis seluruh 26 kolom RACI ISACA, kelompok dapat melakukan verifikasi silang langsung melalui akses resmi ISACA / `cobitonline.isaca.org`.

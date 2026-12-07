@@ -13,3 +13,6 @@ Thumbs.db
 # Python temporary artifacts
 __pycache__/
 *.pyc
+
+# Temporary comparison staging folder (isolated from Zones 1-3)
+_COMPARE_TEMAN/

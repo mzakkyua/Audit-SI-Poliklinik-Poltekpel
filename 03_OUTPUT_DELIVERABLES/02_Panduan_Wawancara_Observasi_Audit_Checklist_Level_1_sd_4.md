@@ -2,7 +2,7 @@
 **Objek Audit:** Layanan & Proses Operasional Poliklinik Politeknik Pelayaran (Poltekpel) Surabaya *(lintas 5 aplikasi aktif & prosedur manual)*  
 **Mata Kuliah:** Audit Sistem Informasi (`SI231135`) — Dosen Pengampu: Siti Mukaromah, S.Kom., M.Kom.  
 **Kelompok:** Audit jaya (Balqis Trihapsari Adiratna, Jonatan Risa Siswanto, Ahmad Fadhoil, Muhammad Zakky Ulil Amry)  
-**Ruang Lingkup Final (Terverifikasi Excel & Bimbingan Bu Siti):** `DSS05` (`100`, **Target L4**) | `MEA03` (`100`, **Target L4**) | `DSS04` (`70`, **Target L3**) | `DSS02` (`55`, **Target L3**)
+**Ruang Lingkup Final (Terverifikasi Excel, Bimbingan Bu Siti & Konsensus Tim):** `DSS05` (`100`, **Target L4**) | `MEA03` (`100`, **Target L4**) | `DSS04` (`70`, **Target L3**) — *3 Objective Final (19 Base Practices)*
 
 ---
 
@@ -19,7 +19,7 @@
    - **Stop Rule & Klaim Level:**
      - **PA 1.1 (`Level 1` — *Base Practices*):** Cukup **L (`> 50%–85%`)** agar Level 1 resmi tercapai. Jika hasil **P/N** (`≤ 50%`), pengukuran **dihentikan** (aktual = Level 0). Jika **L**, lanjut ukur **PA 2.1 & PA 2.2** *hanya untuk melihat detail gap* (Level 2 belum bisa diklaim). Jika **F (`> 85%`)**, lanjut ukur Level 2 dengan peluang klaim resmi Level 2.
      - **PA 2.1 & PA 2.2 (`Level 2` — *Generic Practices*, dinilai berpasangan):** Level 2 resmi tercapai jika PA 1.1 = **F** DAN kedua PA Level 2 minimal **L**. Lanjut ke Level 3 (`PA 3.1` & `PA 3.2`) jika kedua PA Level 2 minimal **L** (klaim resmi Level 3 mensyaratkan PA 2.1 & PA 2.2 keduanya **F** DAN PA 3.1 & PA 3.2 keduanya minimal **L**).
-     - **PA 3.1 & PA 3.2 (`Level 3`) ke PA 4.1 & PA 4.2 (`Level 4` — Khusus `DSS05` & `MEA03`):** Untuk `DSS04` & `DSS02`, pengukuran berhenti maksimal di **Level 3** (Target *To-Be* = Level 3). Untuk `DSS05` & `MEA03` (Target *To-Be* = **Level 4**), pengukuran lanjut ke **PA 4.1 & PA 4.2** hanya jika PA 3.1 & PA 3.2 keduanya minimal **Largely (`> 50%`)**; klaim resmi **Level 4** mensyaratkan Level 1, 2, dan 3 seluruhnya **Fully (`> 85%`)** DAN PA 4.1 & PA 4.2 keduanya minimal **Largely (`> 50%`)**.
+     - **PA 3.1 & PA 3.2 (`Level 3`) ke PA 4.1 & PA 4.2 (`Level 4` — Khusus `DSS05` & `MEA03`):** Untuk `DSS04`, pengukuran berhenti maksimal di **Level 3** (Target *To-Be* = Level 3). Untuk `DSS05` & `MEA03` (Target *To-Be* = **Level 4**), pengukuran lanjut ke **PA 4.1 & PA 4.2** hanya jika PA 3.1 & PA 3.2 keduanya minimal **Largely (`> 50%`)**; klaim resmi **Level 4** mensyaratkan Level 1, 2, dan 3 seluruhnya **Fully (`> 85%`)** DAN PA 4.1 & PA 4.2 keduanya minimal **Largely (`> 50%`)**.
 5. **Anti-Fiktif:** Seluruh kolom skor dan catatan lapangan pada instrumen ini sengaja diisi **`[BELUM ADA DATA LAPANGAN]`** sampai pengambilan data aktual selesai dilakukan.
 
 ---
@@ -192,7 +192,7 @@
 | Kode Practice / PA | Pertanyaan Operasional (`DSS04` — Standardisasi Kelangsungan Layanan) | Target Auditee (A / R) | Daftar Bukti / *Work Product* yang Diminta | Skor (`0 / 0,5 / 1`) | Catatan Bukti Lapangan |
 | :--- | :--- | :--- | :--- | :---: | :--- |
 | **PA 3.1.1** | Apakah proses standar kelangsungan bisnis/layanan (*BCP/DRP*) telah didefinisikan secara baku sebagai pedoman resmi tingkat institusi/unit? | Kepala Unit (`A`), Tim IT (`R`) | Dokumen pedoman/SOP BCP baku tingkat Poltekpel/Poliklinik | `[BELUM ADA DATA LAPANGAN]` | `[BELUM ADA DATA LAPANGAN]` |
-| **PA 3.1.2** | Apakah keterkaitan proses kelangsungan dengan proses penanganan insiden (`DSS02`) dan pelaporan kepatuhan RME (`MEA03`) telah ditetapkan dalam alur standar? | Kepala Unit (`A`), Tim IT (`R`) | Alur kerja terpadu: Insiden → Aktivasi Darurat → Pemulihan → Rekonsiliasi RME | `[BELUM ADA DATA LAPANGAN]` | `[BELUM ADA DATA LAPANGAN]` |
+| **PA 3.1.2** | Apakah keterkaitan proses kelangsungan dengan alur pelaporan insiden ke Tim IT Poltekpel dan pelaporan kepatuhan RME (`MEA03`) telah ditetapkan dalam alur standar? | Kepala Unit (`A`), Tim IT (`R`) | Alur kerja terpadu: Insiden → Aktivasi Darurat → Pemulihan → Rekonsiliasi RME | `[BELUM ADA DATA LAPANGAN]` | `[BELUM ADA DATA LAPANGAN]` |
 | **PA 3.1.3** | Apakah kebutuhan peran, kompetensi, dan infrastruktur cadangan standar untuk menjaga kelangsungan layanan telah ditetapkan? | Kepala Unit (`A`), Tim IT (`R`) | Daftar kebutuhan SDM, pelatihan, dan sarana cadangan standar | `[BELUM ADA DATA LAPANGAN]` | `[BELUM ADA DATA LAPANGAN]` |
 | **PA 3.1.4** | Apakah metode evaluasi efektivitas proses standar kelangsungan layanan (mis. metrik waktu pemulihan & kelengkapan rekonsiliasi) telah ditetapkan? | Kepala Unit (`A`), Tim IT (`R`) | Indikator/checklist evaluasi berkala BCP | `[BELUM ADA DATA LAPANGAN]` | `[BELUM ADA DATA LAPANGAN]` |
 | **PA 3.2.1** | Apakah proses standar kelangsungan layanan diterapkan konsisten setiap kali terjadi gangguan pada kelima aplikasi? | Kepala Unit (`A`), Staf Klinik (`R`), Tim IT (`R`) | Bukti penerapan konsisten (log gangguan & bukti rekonsiliasi pasca-insiden) | `[BELUM ADA DATA LAPANGAN]` | `[BELUM ADA DATA LAPANGAN]` |
@@ -202,67 +202,25 @@
 
 ---
 
-### B.4 `DSS02` — Managed Service Requests and Incidents *(Target *To-Be*: Level 3)*
-
-#### Level 1 — `PA 1.1 Process Performance` (*Base Practices*: 7 Management Practices Resmi `DSS02`)
-| Kode Practice / PA | Pertanyaan Operasional (Poliklinik & 5 Aplikasi) | Target Auditee (A / R) | Daftar Bukti / *Work Product* yang Diminta | Skor (`0 / 0,5 / 1`) | Catatan Bukti Lapangan |
-| :--- | :--- | :--- | :--- | :---: | :--- |
-| **DSS02.01** *Define incident and service request classification schemes* | Apakah Tim IT Poltekpel memiliki skema klasifikasi & tingkat prioritas untuk membedakan insiden kritis (mis. sistem pendaftaran/payment/antrean mati saat jam layanan) vs permintaan layanan biasa (mis. tambah akun, tarik laporan, revisi SIM)? | Tim IT Poltekpel (`A/R`) | Dokumen kategori & matriks prioritas insiden/*service request* (atau penjelasan skema kerja Tim IT) | `[BELUM ADA DATA LAPANGAN]` | `[BELUM ADA DATA LAPANGAN]` |
-| **DSS02.02** *Record, classify and prioritize requests and incidents* | Apakah setiap gangguan/keluhan dari Poliklinik (Trustmedis, Transmedic, Payment BTN, Antrean, SIM Poliklinik) dicatat dalam sistem tiket atau *log* insiden resmi (bukan sekadar chat WhatsApp/telepon tanpa rekam jejak), lengkap dengan waktu lapor & prioritasnya? | Tim IT Poltekpel (`A/R`), Staf Klinik (`R`) | Bukti sistem *ticketing*/buku log/spreadsheet pencatatan insiden TI (atau bukti media pelaporan aktual) | `[BELUM ADA DATA LAPANGAN]` | `[BELUM ADA DATA LAPANGAN]` |
-| **DSS02.03** *Verify, approve and fulfill service requests* | Apakah permintaan layanan dari Poliklinik (pembuatan akun staf baru, perubahan fitur SIM Poliklinik, penarikan data khusus) melalui tahap verifikasi & persetujuan berjenjang (mis. persetujuan Kepala Unit) sebelum dipenuhi Tim IT? | Tim IT Poltekpel (`A/R`), Kepala Unit (`C`) | Bukti formulir/nota dinas/alur persetujuan permintaan layanan TI | `[BELUM ADA DATA LAPANGAN]` | `[BELUM ADA DATA LAPANGAN]` |
-| **DSS02.04** *Investigate, diagnose and allocate incidents* | Apakah terdapat alur jelas dalam menginvestigasi penyebab gangguan dan menentukan eskalasi — kapan diselesaikan langsung oleh Tim IT Poltekpel vs kapan dieskalasi ke **Pusdatin Kemenhub** (Transmedic), **Bank BTN** (Payment), atau vendor? | Tim IT Poltekpel (`A/R`) | Alur/SOP eskalasi insiden; contoh catatan eskalasi ke Pusdatin/Bank BTN | `[BELUM ADA DATA LAPANGAN]` | `[BELUM ADA DATA LAPANGAN]` |
-| **DSS02.05** *Resolve and recover from incidents* | Apakah Tim IT memiliki prosedur/solusi terdokumentasi untuk menyelesaikan gangguan berulang (mis. *bug* Aplikasi Antrean saat WiFi putus, error SIM) serta melakukan pemulihan layanan secara tepat waktu? | Tim IT Poltekpel (`A/R`) | Catatan penyelesaian insiden / *knowledge base* solusi gangguan berulang | `[BELUM ADA DATA LAPANGAN]` | `[BELUM ADA DATA LAPANGAN]` |
-| **DSS02.06** *Close service requests and incidents* | Sebelum sebuah laporan gangguan dinyatakan selesai (*closed*), apakah Tim IT mengonfirmasi kembali kepada staf Poliklinik bahwa aplikasi/layanan sudah benar-benar normal dan mencatat status penyelesaiannya? | Tim IT Poltekpel (`A/R`), Staf Klinik (`R`) | Bukti konfirmasi penyelesaian insiden & pencatatan status *closed* pada log/tiket | `[BELUM ADA DATA LAPANGAN]` | `[BELUM ADA DATA LAPANGAN]` |
-| **DSS02.07** *Track status and produce reports* | Apakah status penanganan insiden dipantau hingga tuntas dan dibuat laporan/rekap tren insiden secara berkala (jumlah gangguan per aplikasi, rata-rata waktu selesai) untuk bahan evaluasi Kepala Unit Poliklinik? | Tim IT Poltekpel (`A/R`), Kepala Unit (`I`) | Contoh laporan rekap insiden bulanan/triwulanan yang disampaikan ke unit terkait | `[BELUM ADA DATA LAPANGAN]` | `[BELUM ADA DATA LAPANGAN]` |
-
-> **Rekap PA 1.1 `DSS02`:** $\text{Rating PA 1.1} = \frac{\sum \text{Skor}}{7} \times 100\% =$ `[BELUM ADA DATA LAPANGAN]` *(Status N/P/L/F: `[BELUM ADA DATA LAPANGAN]`)*.
-
-#### Level 2 — `PA 2.1` & `PA 2.2` (*Generic Practices* — `DSS02`)
-| Kode Practice / PA | Pertanyaan Operasional (`DSS02` — Penanganan Permintaan & Insiden) | Target Auditee (A / R) | Daftar Bukti / *Work Product* yang Diminta | Skor (`0 / 0,5 / 1`) | Catatan Bukti Lapangan |
-| :--- | :--- | :--- | :--- | :---: | :--- |
-| **PA 2.1.1** | Apakah target kinerja penanganan insiden (*SLA* respon & waktu penyelesaian gangguan untuk layanan kritis klinik) telah ditetapkan secara terdokumentasi? | Tim IT (`A/R`), Kepala Unit (`C`) | Dokumen SLA internal / standar waktu respon penanganan gangguan TI | `[BELUM ADA DATA LAPANGAN]` | `[BELUM ADA DATA LAPANGAN]` |
-| **PA 2.1.2** | Apakah penanganan permintaan & insiden harian direncanakan (alokasi PIC/piket IT) dan dipantau kepatuhannya terhadap target waktu? | Tim IT (`A/R`) | Jadwal piket/alokasi teknisi & pemantauan status tiket/gangguan | `[BELUM ADA DATA LAPANGAN]` | `[BELUM ADA DATA LAPANGAN]` |
-| **PA 2.1.3** | Apakah dilakukan penyesuaian bila penanganan insiden meleset dari rencana (mis. eskalasi internal/eksternal bila gangguan berlarut)? | Tim IT (`A/R`), Kepala Unit (`C`) | Catatan eskalasi atau langkah penyesuaian saat terjadi antrean/keterlambatan perbaikan | `[BELUM ADA DATA LAPANGAN]` | `[BELUM ADA DATA LAPANGAN]` |
-| **PA 2.1.4** | Apakah tanggung jawab dan kewenangan pelaporan serta penyelesaian insiden (antara Staf Klinik, Kepala Unit, dan Tim IT Poltekpel) telah ditetapkan jelas? | Tim IT (`A/R`), Kepala Unit (`C`) | SOP pelaporan gangguan / penetapan kontak resmi *helpdesk* Tim IT | `[BELUM ADA DATA LAPANGAN]` | `[BELUM ADA DATA LAPANGAN]` |
-| **PA 2.2.1** | Apakah standar format *work product* insiden (format tiket/log insiden, formulir permintaan layanan, laporan rekap gangguan) telah ditetapkan? | Tim IT (`A/R`) | Template baku form/tiket insiden & format laporan rekap | `[BELUM ADA DATA LAPANGAN]` | `[BELUM ADA DATA LAPANGAN]` |
-| **PA 2.2.2** | Apakah seluruh dokumentasi tiket/log insiden dan riwayat perbaikan 5 aplikasi Poliklinik dikelola dan disimpan dengan baik? | Tim IT (`A/R`) | Arsip log insiden / riwayat perbaikan aplikasi klinik | `[BELUM ADA DATA LAPANGAN]` | `[BELUM ADA DATA LAPANGAN]` |
-| **PA 2.2.3** | Apakah setiap catatan insiden diidentifikasi secara unik (nomor tiket/tanggal/aplikasi/pelapor) dan dikontrol statusnya dengan tepat? | Tim IT (`A/R`) | Bukti penomoran tiket/log terstruktur (bukan chat tersebar tanpa indeks) | `[BELUM ADA DATA LAPANGAN]` | `[BELUM ADA DATA LAPANGAN]` |
-| **PA 2.2.4** | Apakah log & laporan insiden direview secara berkala sesuai rencana untuk mengidentifikasi gangguan berulang (seperti WiFi/BTN/Trustmedis)? | Tim IT (`A/R`), Kepala Unit (`C`) | Catatan review berkala log insiden bersama pihak unit/manajemen | `[BELUM ADA DATA LAPANGAN]` | `[BELUM ADA DATA LAPANGAN]` |
-
-#### Level 3 — `PA 3.1` & `PA 3.2` (*Generic Practices* — `DSS02`)*
-*(Diukur hanya jika PA 2.1 & PA 2.2 keduanya minimal **Largely** `> 50%`).*
-| Kode Practice / PA | Pertanyaan Operasional (`DSS02` — Standardisasi Manajemen Insiden) | Target Auditee (A / R) | Daftar Bukti / *Work Product* yang Diminta | Skor (`0 / 0,5 / 1`) | Catatan Bukti Lapangan |
-| :--- | :--- | :--- | :--- | :---: | :--- |
-| **PA 3.1.1** | Apakah proses standar penanganan permintaan & insiden TI (*Incident & Service Request Management*) telah didefinisikan secara baku di tingkat Poltekpel? | Tim IT (`A/R`) | Dokumen SOP baku *Service Desk* / penanganan insiden tingkat kampus | `[BELUM ADA DATA LAPANGAN]` | `[BELUM ADA DATA LAPANGAN]` |
-| **PA 3.1.2** | Apakah alur keterkaitan proses penanganan insiden dengan eskalasi pihak ketiga (Pusdatin/BTN) dan manajemen masalah/kelangsungan (`DSS04`) ditetapkan? | Tim IT (`A/R`) | Flowchart/SOP terpadu alur eskalasi internal & eksternal | `[BELUM ADA DATA LAPANGAN]` | `[BELUM ADA DATA LAPANGAN]` |
-| **PA 3.1.3** | Apakah peran, kompetensi teknisi, dan perangkat pendukung (*ticketing tool* / *helpdesk*) yang dibutuhkan untuk proses standar telah ditetapkan? | Tim IT (`A/R`) | Dokumen struktur *helpdesk*, standar kompetensi, & sarana pendukung | `[BELUM ADA DATA LAPANGAN]` | `[BELUM ADA DATA LAPANGAN]` |
-| **PA 3.1.4** | Apakah metode pengukuran kinerja proses standar insiden (mis. *MTTR*, tingkat kepuasan pengguna klinik, rasio insiden berulang) telah ditetapkan? | Tim IT (`A/R`) | Dokumen KPI/metrik pemantauan layanan *helpdesk* | `[BELUM ADA DATA LAPANGAN]` | `[BELUM ADA DATA LAPANGAN]` |
-| **PA 3.2.1** | Apakah proses standar pelaporan & penanganan insiden diterapkan konsisten untuk seluruh keluhan dari Poliklinik? | Tim IT (`A/R`), Staf Klinik (`R`) | Bukti konsistensi penggunaan alur resmi (seluruh keluhan masuk log/tiket) | `[BELUM ADA DATA LAPANGAN]` | `[BELUM ADA DATA LAPANGAN]` |
-| **PA 3.2.2** | Apakah staf Poliklinik & teknisi IT telah disosialisasikan dan terlatih menggunakan alur pelaporan insiden standar? | Tim IT (`A/R`), Staf Klinik (`R`) | Bukti panduan pengguna/*helpdesk* & sosialisasi alur pelaporan | `[BELUM ADA DATA LAPANGAN]` | `[BELUM ADA DATA LAPANGAN]` |
-| **PA 3.2.3** | Apakah sistem *helpdesk*/pencatatan dan sumber daya teknisi tersedia memadai (mengurangi risiko *single point of failure* SDM IT)? | Tim IT (`A/R`) | Bukti ketersediaan sistem *helpdesk* & pembagian beban teknisi | `[BELUM ADA DATA LAPANGAN]` | `[BELUM ADA DATA LAPANGAN]` |
-| **PA 3.2.4** | Apakah data historis insiden Poliklinik dikumpulkan dan dianalisis rutin sebagai dasar peningkatan kualitas layanan TI? | Tim IT (`A/R`), Kepala Unit (`C`) | Laporan analisis tren insiden & daftar perbaikan berkelanjutan | `[BELUM ADA DATA LAPANGAN]` | `[BELUM ADA DATA LAPANGAN]` |
-
----
-
 ## BAGIAN C — TEMPLATE LOG BUKTI WAWANCARA & OBSERVASI LAPANGAN
 *(Mengikuti persis format Lampiran PDF `Contoh Laporan Hasil Audit` Bu Siti hal. 8. Catatan privasi: di badan laporan narasumber cukup disebut **jabatannya**, sedangkan nama lengkap hanya dicantumkan pada tabel lampiran ini).*
 
-| No | Tanggal dan Waktu | Narasumber (Nama & Jabatan) | Topik atau Bagian yang Dibahas | Foto Dokumentasi | Tautan Transkrip atau Rekaman |
+| No | Tanggal dan Waktu | Narasumber (Nama & Jabatan) | Topik atau Bagian yang Dibahas | Foto / Bukti Dokumentasi | Tautan Transkrip / Rekaman / Chat |
 | :---: | :--- | :--- | :--- | :--- | :--- |
-| 1 | `[BELUM ADA DATA LAPANGAN]` | `[Nama & Jabatan — Kepala Unit Poliklinik]` | Celah Data #1 & #2, `MEA03`, `DSS04`, `DSS05.04–05.06`, `PA 2.1–3.2` | `[tempel foto — atas izin narasumber]` | `[tautan transkrip/rekaman]` |
-| 2 | `[BELUM ADA DATA LAPANGAN]` | `[Nama & Jabatan — Staf Admisi/RM & Farmasi]` | Celah Data #2, `DSS05.03–05.06`, `MEA03.03`, `DSS04` fallback manual, `DSS02.02/02.06` | `[tempel foto — atas izin narasumber]` | `[tautan transkrip/rekaman]` |
-| 3 | `[BELUM ADA DATA LAPANGAN]` | `[Nama & Jabatan — Perwakilan Tim IT Poltekpel]` | `DSS05.01–05.04/05.07`, `DSS04.02/04.07/04.08`, `DSS02.01–02.07`, `MEA03.01–03.03` | `[tempel foto — atas izin narasumber]` | `[tautan transkrip/rekaman]` |
+| 1 | `[BELUM ADA DATA LAPANGAN]` | `[Nama & Jabatan — Kepala Unit Poliklinik]` | Celah Data #1 & #2, `MEA03`, `DSS04`, `DSS05.04–05.06`, `PA 2.1–4.2` | `[tempel foto/bukti — atas izin narasumber]` | `[tautan transkrip/rekaman]` |
+| 2 | `[BELUM ADA DATA LAPANGAN]` | `[Nama & Jabatan — Staf Admisi/RM & Farmasi]` | Celah Data #2, `DSS05.03–05.06`, `MEA03.03`, `DSS04` fallback manual | `[tempel foto/bukti — atas izin narasumber]` | `[tautan transkrip/rekaman]` |
+| 3 | `[BELUM ADA DATA LAPANGAN]` | `[Nama & Jabatan — Perwakilan Tim IT Poltekpel]` | `DSS05.01–05.04/05.07`, `DSS04.02/04.07/04.08`, `MEA03.01–03.03` | `[tempel foto/bukti — atas izin narasumber]` | `[tautan transkrip/rekaman]` |
 | 4 | `[BELUM ADA DATA LAPANGAN]` | `[Lokasi Observasi — Loket Admisi, Ruang RM, Farmasi]` | Observasi akses fisik ruang RM, layar PC loket, prosedur kwitansi manual & antrean | `[tempel foto — atas izin narasumber]` | `[catatan observasi]` |
 
-**Checklist Persiapan Fisik Sebelum Berangkat ke Poliklinik Poltekpel:**
-- [ ] Cetak fisik surat izin resmi Fasilkom No. `7511/UN.63.7/XI/2026` (`01_DATA_KELOMPOK/13797.pdf`).
-- [ ] Cetak instrumen Bagian A & B (atau bawa tablet/laptop) + siapkan perekam suara (wajib minta persetujuan narasumber sebelum merekam/memfoto).
-- [ ] Ambil foto dokumentasi di lokasi bersama narasumber & surat izin fisik (syarat bukti lapangan Bu Siti).
-- [ ] Jangan lupa ambil foto setiap kali bimbingan dengan Bu Siti (untuk tabel **Bukti Konsultasi dengan Dosen** di Lampiran Laporan Akhir).
+**Checklist Persiapan Pengumpulan Bukti (Luring / Daring / WA):**
+- [ ] Cetak fisik surat izin resmi Fasilkom No. `7511/UN.63.7/XI/2026` (`01_DATA_KELOMPOK/13797.pdf`) bagi perwakilan tim yang berkunjung ke lokasi.
+- [ ] Siapkan *Audit Working Paper* Bagian A & B + perekam suara/catatan (wajib minta persetujuan narasumber sebelum merekam/memfoto).
+- [ ] Ambil foto dokumentasi di lokasi bersama narasumber & surat izin fisik (serta simpan arsip *screenshot* bila ada konfirmasi lanjutan via daring/WA).
+- [ ] Pastikan foto bukti bimbingan dengan Bu Siti sudah dikumpulkan untuk tabel **Bukti Konsultasi dengan Dosen** di Lampiran Laporan Akhir.
 
 ---
 
 > **Catatan Transparansi Akademik (COBIT 2019 & ISO/IEC 33020):**  
-> 1. Seluruh 26 *Base Practices* pada **PA 1.1** (`DSS05.01–05.07`, `MEA03.01–03.04`, `DSS04.01–04.08`, `DSS02.01–02.07`) menggunakan kode dan judul *Management Practice* resmi **COBIT 2019**.  
+> 1. Seluruh 19 *Base Practices* pada **PA 1.1** (`DSS05.01–05.07`, `MEA03.01–03.04`, `DSS04.01–04.08`) menggunakan kode dan judul *Management Practice* resmi **COBIT 2019**.  
 > 2. Empat *Generic Practices* pada **PA 2.1** dan **PA 2.2** mengikuti redaksi persis panduan resmi Bu Siti (*Perhitungan Capability Level*, hal. 6).  
 > 3. Empat *Generic Practices* pada **PA 3.1 (*Process Definition*)**, **PA 3.2 (*Process Deployment*)**, serta **PA 4.1 (*Process Measurement*)** dan **PA 4.2 (*Process Control*)** (khusus `DSS05` & `MEA03`) disusun mengikuti standar **ISO/IEC 33020** yang dirujuk panduan dosen. Sesuai arahan bimbingan Bu Siti (Des 2026), kelompok dapat memanfaatkan jurnal pembanding berdomain sama pada [04_Referensi_Jurnal_Pembanding_Domain_COBIT_2019.md](file:///home/cycoel/Projects/Audit-SI-Poliklinik-Poltekpel/03_OUTPUT_DELIVERABLES/04_Referensi_Jurnal_Pembanding_Domain_COBIT_2019.md) sebagai rujukan indikator operasional, contoh bukti pendukung, dan dasar rekomendasi — atau memverifikasi teks verbatimnya pada publikasi resmi ISACA / `cobitonline.isaca.org`.
